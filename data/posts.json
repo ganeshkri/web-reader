@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T07:21:52+00:00",
- "count": 143,
+ "updated": "2026-12-22T07:38:00+00:00",
+ "count": 144,
  "categories": [
   "Technology",
   "Snowflake CoWork",
@@ -10,6 +10,17 @@
   "Data Governance & Optimization"
  ],
  "posts": [
+  {
+   "url": "https://www.kipi.ai/insights/blog/where-snowflake-coco-fits-in-a-modern-data-team",
+   "title": "Where Snowflake CoCo Fits in a Modern Data Team  - Agentflow - Webflow HTML Website Template",
+   "description": null,
+   "image": "https://cdn.prod.website-files.com/6a68940c197ed23f9936d72b/6af21fede4f26bfc1fd44565_Supercharge%20Data%20Teams%20with%20CoCo-2.png",
+   "date": "2026-12-21",
+   "categories": [
+    "Agentic Workflows & Cortex AI"
+   ],
+   "first_seen": "2026-11-15T20:57:11+00:00"
+  },
   {
    "url": "https://www.kipi.ai/insights/blog/streamlining-data-ingestion-mysql-to-snowflake-via-openflow-and-coco",
    "title": "Streamlining Data Ingestion: MySQL to Snowflake via OpenFlow and CoCo  - Agentflow - Webflow HTML Website Template",
@@ -116,6 +127,17 @@
    "first_seen": "2026-11-15T20:57:11+00:00"
   },
   {
+   "url": "https://www.kipi.ai/insights/blog/snowflake-coco-for-bi-teams-build-dashboards-where-your-data-lives",
+   "title": "Snowflake CoCo for BI Teams: Build Dashboards Where Your Data Lives  - Agentflow - Webflow HTML Website Template",
+   "description": null,
+   "image": "https://cdn.prod.website-files.com/6a68940c197ed23f9936d72b/6b297baeb93df5dff74121b0_Unify_BI_Dashboards_Snowflake_3x2.png",
+   "date": null,
+   "categories": [
+    "Agentic Workflows & Cortex AI"
+   ],
+   "first_seen": "2026-12-22T07:37:07+00:00"
+  },
+  {
    "url": "https://www.kipi.ai/insights/blog/kipi-ai-named-2026-snowflake-global-telecom-partner-of-the-year",
    "title": "Kipi.ai Named 2026 Snowflake Global Telecom Partner of the Year  - Agentflow - Webflow HTML Website Template",
    "description": null,
@@ -128,17 +150,6 @@
     "Press",
     "Snowflake CoWork",
     "Technology"
-   ],
-   "first_seen": "2026-11-15T20:57:11+00:00"
-  },
-  {
-   "url": "https://www.kipi.ai/insights/blog/where-snowflake-coco-fits-in-a-modern-data-team",
-   "title": "Where Snowflake CoCo Fits in a Modern Data Team  - Agentflow - Webflow HTML Website Template",
-   "description": null,
-   "image": "https://cdn.prod.website-files.com/6a68940c197ed23f9936d72b/6af21fede4f26bfc1fd44565_Supercharge%20Data%20Teams%20with%20CoCo-2.png",
-   "date": null,
-   "categories": [
-    "Agentic Workflows & Cortex AI"
    ],
    "first_seen": "2026-11-15T20:57:11+00:00"
   },
